@@ -171,6 +171,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Knit MCP](https://developers.getknit.dev/docs/knit-mcp-server-getting-started)** - Connect with 10,000+ tools across HRIS, ATS, CRM, Accounting, Calendar, Meeting, Ticketing, and more categories.
 - **[Kontent.ai](https://github.com/kontent-ai/mcp-server)** - Create, manage, and explore your content and content model using natural language in any MCP-compatible AI tool.
 - **[Last9](https://github.com/last9/last9-mcp-server)** - Seamlessly bring real-time production context—logs, metrics, and traces—into your local environment to auto-fix code faster.
+- **[LaunchFilter](https://github.com/launchfilter/launchfilter-mcp)** - Stateless Directory Intelligence MCP server (`https://launchfilter.com/mcp`) providing 738 audited startup directories, 274 clean no-badge picks, real form playbooks, and multi-day submission plans via 4 tools (`list_sites`, `get_channel_playbook`, `create_submission_plan`, `whoami`). Paid ($79 one-time key, no login; `tools/list` discoverable without key).
 - **[Logfire](https://github.com/pydantic/logfire-mcp)** - Provides access to OpenTelemetry traces and metrics through Logfire.
 - **[Langfuse Prompt Management](https://github.com/langfuse/mcp-server-langfuse)** - Open-source tool for collaborative editing, versioning, evaluating, and releasing prompts.
 - **[LINE Official Account](https://github.com/line/line-bot-mcp-server)** - Integrates the LINE Messaging API to connect an AI Agent to the LINE Official Account.
